@@ -1,6 +1,3 @@
-#!/usr/bin/env python
-# coding: utf-8
-
 # # Transformer
 # 
 # In this assignment, you’ll explore the Transformer architecture, a neural network that leverages parallel processing to significantly accelerate training.
